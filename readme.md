@@ -108,24 +108,3 @@ Removes a task from the database.
     ```
 *   **ID Handling:** IDs are generated sequentially based on the array length.
 
-## 📄 License
-
-This project is licensed under the ISC License.
-
-***
-
-### Suggested Repository Name & Description
-
-Here are a few options for naming this repository:
-
-**Option 1: Clear & Functional**
-*   **Name:** `node-express-task-api`
-*   **Description:** A RESTful API for managing tasks using Node.js, Express, and local JSON persistence.
-
-**Option 2: Skill Focused**
-*   **Name:** `express-filesystem-crud`
-*   **Description:** Demonstration of CRUD operations and file-system database management using Express.js.
-
-**Option 3: Simple**
-*   **Name:** `simple-task-manager-backend`
-*   **Description:** A lightweight backend service for a task management application.
