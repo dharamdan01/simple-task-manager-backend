@@ -1,0 +1,16 @@
+{
+  "name": "task-management-rest-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "task-management.js",
+  "scripts": {
+    "start": "node task-management.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
