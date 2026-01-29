@@ -1,7 +1,3 @@
-Based on the code provided in the `task-management.js` file, here is a complete and professional `README.md`.
-
-***
-
 # Task Management REST API
 
 A lightweight RESTful API built with **Node.js** and **Express** that allows users to create, read, update, and delete (CRUD) tasks. The application persists data locally using a JSON file (`tasks.json`), acting as a simple file-based database.
